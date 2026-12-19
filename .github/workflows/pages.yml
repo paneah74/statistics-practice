@@ -5,11 +5,17 @@ on:
     paths:
       - questions.json
       - build.py
+      - quiz.js
+      - presentation.html
+      - statistics-summary.pptx
       - .github/workflows/pages.yml
   pull_request:
     paths:
       - questions.json
       - build.py
+      - quiz.js
+      - presentation.html
+      - statistics-summary.pptx
       - .github/workflows/pages.yml
   workflow_dispatch:
 
